@@ -6,7 +6,7 @@
 ![Status](https://img.shields.io/badge/status-completed-success)
 
 Research project carried out at **École Polytechnique** (CMAP), under the supervision of **Prof. Eduardo Abi Jaber**.
-Authors: **Frank Dzikouk**, Christèle Jasser, Anas Dahbi.
+Authors: **Frank Dzikouk**, Christele Jasser, Anas Dahbi.
 
 📄 **Full report (in French):** [`Rapport_EA_recherche_P1.pdf`](Rapport_EA_recherche_P1.pdf)
 
